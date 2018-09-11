@@ -16,7 +16,7 @@ Wie könnte ein typischer Podcast ablaufen:
 * Die Suche nach dem common ground, von dem aus man erst losdiskutieren kann. (Es ist gut, wenn es möglichst wenige Morde gibt)
 * Wenn das Thema nicht in einem Aufwasch erledigt werden kann, geht es wann anders weiter.
 * Auf einer begleitenden Webseite wird die bisherige Diskussion graphisch dargestellt.
-* Es ist möglich, dass die Modertoren Argumente zurückweisen, weil sie nicht konsistent sind.
+* Es ist möglich, dass die Moderatoren Argumente zurückweisen, weil sie nicht konsistent sind.
 
 ## Todos ##
 
@@ -33,6 +33,7 @@ Wie könnte ein typischer Podcast ablaufen:
 * Es sollte mehr direkte Demokratie geben.
 * Sprachgendern (whooha).
 * Straße X sollte umbenannt werden. (Das wäre nur von lokalem Interesse, es könnten sich aber Diskussionsteilnehmer finden lassen) Ein konkretes Beispiel wäre die Takustraße. Hier bestünde Berlinweites Interesse, aber kaum darüber hinaus, das wäre vielleicht ideal.
+* Die aktuelle Organspendedebatte: Opt in oder opt out?
 
 ## Mögliche Teilnehmer ##
 
