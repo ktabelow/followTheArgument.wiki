@@ -1,6 +1,6 @@
 # Documenting and Visualizing Argumentations #
 [x](url)
-Es gibt gerade einen Podcast, der von der Intention her sehr nah an dem ist, was wir machen wollen: [sweet reason, BBC](https://www.bbc.co.uk/programmes/b0bclfsr). Noch hat den noch niemand von uns angehört.
+Es gibt gerade einen Podcast, der von der Intention her sehr nah an dem ist, was wir machen wollen: [sweet reason ( BBC)](https://www.bbc.co.uk/programmes/b0bclfsr). Noch hat den wohl noch niemand von uns angehört.
 
 ## Ablaufplan ##
 
