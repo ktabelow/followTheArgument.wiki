@@ -31,6 +31,7 @@ Wie könnte ein typischer Podcast ablaufen:
 ## Mögliche Themen ##
 
 * Straße X sollte umbenannt werden. (Das wäre nur von lokalem Interesse, es könnten sich aber Diskussionsteilnehmer finden lassen) Ein konkretes Beispiel wäre die Takustraße. Hier bestünde Berlinweites Interesse, aber kaum darüber hinaus, das wäre vielleicht ideal.
+* Studentische Verträge an der HU. Heißes Thema, aber etwas lokal.
 * Soll ein verpflichtendes soziales Jahr eingeführt werden?
 * Die aktuelle Organspendedebatte: Opt in oder opt out?
 * Soll die Bundeswehr abgeschafft werden?
